@@ -151,21 +151,22 @@
     nav a:hover{color:#FFD0E0}
     nav a:hover::after{width:100%}
 
-    .hero{
-      min-height:calc(100vh - 82px);
-      background:
-        linear-gradient(135deg,rgba(91,42,134,.88),rgba(194,24,91,.76)),
-        url('UNITEbg.png') center/cover;
-      display:flex;
-      flex-direction:column;
-      justify-content:center;
-      align-items:center;
-      text-align:center;
-      color:#fff;
-      padding:60px 20px;
-      position:relative;
-      isolation:isolate;
-    }
+.hero {
+    min-height: calc(100vh - 82px);
+    background:
+        url('UNITEbg.png') center/cover no-repeat;
+
+    filter: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 60px 20px;
+    position: relative;
+    isolation: isolate;
+}
 
     .hero::before{
       content:"";

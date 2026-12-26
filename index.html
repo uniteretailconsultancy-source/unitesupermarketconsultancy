@@ -485,14 +485,21 @@
     const message = [
       '*New Enquiry – Unite Supermarket Consultancy*',
       '',
-      '*Name:* ' + name,
+      '*Name:* ' + formatName(name),
       '*Phone:* ' + phone,
       '*District:* ' + district,
       '*Requirement:* ' + businessType,
       details ? '*Project details:* ' + details : ''
-    ].filter(Boolean).join('\\n');
+    ].filter(Boolean).join(' \n');
     window.open('https://wa.me/919025499395?text=' + encodeURIComponent(message), '_blank', 'noopener');
   });
+
+  function formatName(name) {
+  return name
+    .trim()
+    .toLowerCase()
+    .replace(/\b[a-z]/g, letter => letter.toUpperCase());
+}
 
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
